@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "飞书文档复制插件（含图片）",
+  "version": "1.0.0",
+  "description": "解除文档复制限制，一键复制整篇文档（富文本+图片附件链接），支持导出 HTML、Markdown+图片 ZIP；支持飞书官方域名、专属单位自定义域名与 /manual/ 手册页",
+  "permissions": [
+    "activeTab",
+    "clipboardWrite",
+    "declarativeNetRequest",
+    "offscreen",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "飞书文档复制插件（含图片）"
+  }
+}

@@ -1,0 +1,77 @@
+/* 飞书文档复制插件（含图片）- 页面内注入样式 */
+
+#fscp-fab {
+    position: fixed !important;
+    right: 20px !important;
+    bottom: 96px !important;
+    z-index: 2147483000 !important;
+    width: 44px !important;
+    height: 44px !important;
+    border-radius: 50% !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    cursor: pointer !important;
+    background: linear-gradient(135deg, #3370ff 0%, #5b8cff 100%) !important;
+    color: #fff !important;
+    box-shadow: 0 6px 18px rgba(51, 112, 255, 0.38), 0 1px 3px rgba(0, 0, 0, 0.12) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: transform 0.15s ease, box-shadow 0.15s ease !important;
+    user-select: none !important;
+    -webkit-user-select: none !important;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif !important;
+}
+#fscp-fab:hover {
+    transform: translateY(-2px) scale(1.04) !important;
+    box-shadow: 0 10px 24px rgba(51, 112, 255, 0.46) !important;
+}
+#fscp-fab:active {
+    transform: scale(0.97) !important;
+}
+#fscp-fab svg {
+    width: 22px !important;
+    height: 22px !important;
+    display: block !important;
+    pointer-events: none !important;
+}
+#fscp-fab.fscp-busy {
+    pointer-events: none !important;
+    opacity: 0.75 !important;
+}
+
+#fscp-toast {
+    position: fixed !important;
+    right: 20px !important;
+    bottom: 152px !important;
+    z-index: 2147483001 !important;
+    max-width: 340px !important;
+    padding: 10px 14px !important;
+    border-radius: 10px !important;
+    background: rgba(23, 26, 33, 0.92) !important;
+    color: #fff !important;
+    font-size: 13px !important;
+    line-height: 1.45 !important;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif !important;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.24) !important;
+    word-break: break-word !important;
+    pointer-events: none !important;
+    opacity: 0 !important;
+    transform: translateY(6px) !important;
+    transition: opacity 0.18s ease, transform 0.18s ease !important;
+}
+#fscp-toast.fscp-show {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+#fscp-toast.fscp-error {
+    background: rgba(186, 45, 45, 0.94) !important;
+}
+
+.fscp-pick-hover {
+    outline: 2px dashed #3370ff !important;
+    outline-offset: 2px !important;
+    background-color: rgba(51, 112, 255, 0.06) !important;
+    cursor: crosshair !important;
+}
